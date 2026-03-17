@@ -64,3 +64,6 @@ Totito/
 ## Basado en
 
 Tutorial oficial de React → https://react.dev/learn/tutorial-tic-tac-toe
+
+## Video 
+https://youtu.be/8aUQRolQnwI  
